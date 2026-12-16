@@ -16,10 +16,26 @@ Nothing is installed, and no audio is recorded or sent anywhere. Your ear and vo
 
 - Windows 10 version 2004 or later, or Windows 11
 - Windows PowerShell 5.1 (included with Windows)
-- Stereo Bluetooth earbuds
+- Stereo earbuds or headphones (see Compatibility)
 - An iPhone paired with the PC
 
-Used so far with Soundcore Life Note 3i earbuds, an iPhone and a Windows laptop.
+## Compatibility
+
+Tested only with Soundcore Life Note 3i earbuds, an iPhone and a Windows 11 laptop. EarSplit changes the left and right sound that Windows sends out and never talks to the earbuds directly, so other brands should work too.
+
+| Device | Expected to work? |
+|---|---|
+| Stereo wireless earbuds, any brand | Yes, if they connect to the PC as normal stereo headphones |
+| Over-ear Bluetooth headphones | Yes |
+| Wired earphones or USB headsets | Yes |
+| Single-ear or mono headsets | No, there is no second side to split to |
+| Android phones as the source | Probably, not tested |
+| Mac or Linux computers | No |
+
+If you hear both sources in one ear:
+
+- Turn off mono and spatial audio in Windows and in the earbuds' own app.
+- Keep the spare earbud out of its case. Some models switch to mono when one earbud is put away.
 
 ## Setup
 
